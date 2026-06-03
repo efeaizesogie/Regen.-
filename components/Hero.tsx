@@ -149,7 +149,7 @@ const ScrambleText: React.FC<{ children: string; className?: string; hoverTrigge
   );
 };
 
-export const Hero: React.FC = () => {
+export const Hero: React.FC<{ onGetStarted?: () => void }> = ({ onGetStarted }) => {
   const { scrollY } = useScroll();
   const opacity = useTransform(scrollY, [0, 400], [1, 0]);
   const scale = useTransform(scrollY, [0, 1000], [1, 1.2]);
@@ -246,7 +246,7 @@ export const Hero: React.FC = () => {
             transition={{ duration: 0.8, delay: 1 }}
             className="flex flex-col sm:flex-row gap-6 justify-center items-center"
           >
-            <button className="group relative h-14 px-8 rounded-full bg-nature-600/90 hover:bg-nature-600 text-white overflow-hidden shadow-[0_0_40px_-10px_rgba(57,164,99,0.5)] transition-all hover:scale-105 backdrop-blur-sm">
+            <button onClick={onGetStarted} className="group relative h-14 px-8 rounded-full bg-nature-600/90 hover:bg-nature-600 text-white overflow-hidden shadow-[0_0_40px_-10px_rgba(57,164,99,0.5)] transition-all hover:scale-105 backdrop-blur-sm" id="hero-join-btn">
               <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-in-out" />
               <span className="relative z-10 flex items-center gap-2 font-medium text-lg">
                 Join the Movement <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />

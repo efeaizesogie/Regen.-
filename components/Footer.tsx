@@ -30,7 +30,7 @@ export const Footer: React.FC = () => {
           </div>
         </div>
         <div className="flex flex-col md:flex-row justify-between items-center text-sm">
-          <p>&copy; 2024 Regen Technologies Inc.</p>
+          <p>&copy; 2026 Regen Technologies Inc.</p>
           <div className="flex gap-4 mt-4 md:mt-0">
              <span className="inline-block w-2 h-2 rounded-full bg-green-500"></span>
              <span>Carbon Neutral Since 2021</span>

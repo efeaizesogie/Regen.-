@@ -47,7 +47,7 @@ export const Button: React.FC<{ children: React.ReactNode; variant?: 'primary' |
   const baseClasses = "px-8 py-3 rounded-full text-lg font-medium tracking-wide transition-all duration-300 transform hover:scale-105 active:scale-95";
   const variants = {
     primary: "bg-nature-700 text-white hover:bg-nature-800 shadow-lg shadow-nature-700/20",
-    outline: "border-2 border-nature-700 text-nature-800 hover:bg-nature-50"
+    outline: "border-2 border-nature-700 text-nature-800 dark:text-nature-200 hover:bg-nature-50 dark:hover:bg-forest-900/50"
   };
 
   return (

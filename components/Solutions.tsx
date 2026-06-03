@@ -10,24 +10,24 @@ const SolutionCard: React.FC<{ title: string; desc: string; icon: React.ReactNod
     transition={{ duration: 0.5, delay: index * 0.1 }}
     whileHover={{ y: -5 }}
     viewport={{ once: true }}
-    className="bg-nature-50 p-8 rounded-3xl border border-nature-100 hover:border-nature-300 hover:shadow-lg hover:shadow-nature-200/50 transition-all duration-300 group cursor-default"
+    className="bg-nature-50 dark:bg-forest-950 p-8 rounded-3xl border border-nature-100 dark:border-forest-800 hover:border-nature-300 dark:hover:border-nature-500 hover:shadow-lg hover:shadow-nature-200/50 dark:hover:shadow-black/20 transition-all duration-300 group cursor-default"
   >
-    <div className="w-12 h-12 bg-white rounded-2xl flex items-center justify-center text-nature-600 mb-6 group-hover:bg-nature-600 group-hover:text-white transition-colors duration-300">
+    <div className="w-12 h-12 bg-white dark:bg-forest-850 rounded-2xl flex items-center justify-center text-nature-600 mb-6 group-hover:bg-nature-600 group-hover:text-white transition-colors duration-300">
       {icon}
     </div>
-    <h3 className="text-xl font-bold text-stone-800 mb-3">{title}</h3>
-    <p className="text-stone-600 leading-relaxed text-sm">{desc}</p>
+    <h3 className="text-xl font-bold text-stone-800 dark:text-stone-100 mb-3">{title}</h3>
+    <p className="text-stone-600 dark:text-stone-300 leading-relaxed text-sm">{desc}</p>
   </motion.div>
 );
 
 export const Solutions: React.FC = () => {
   return (
-    <Section className="bg-white">
+    <Section className="bg-white dark:bg-forest-900 transition-colors duration-300">
       <div className="container mx-auto px-6">
         <div className="max-w-3xl mx-auto text-center mb-16">
           <FadeIn>
-            <h2 className="font-serif text-4xl text-stone-900 mb-4">Nature + Technology</h2>
-            <p className="text-stone-600 text-lg">We merge biomimicry with advanced engineering to create systems that function like living organisms.</p>
+            <h2 className="font-serif text-4xl text-stone-900 dark:text-white mb-4">Nature + Technology</h2>
+            <p className="text-stone-600 dark:text-stone-300 text-lg">We merge biomimicry with advanced engineering to create systems that function like living organisms.</p>
           </FadeIn>
         </div>
 
